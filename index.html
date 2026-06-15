@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Payroll Management System</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+
+    <script defer src="./js/app.js"></script>
+</head>
+
+<body>
+
+    <div class="bg-blur one"></div>
+    <div class="bg-blur two"></div>
+
+    <div class="container">
+
+        <header class="glass">
+            <h1>Payroll Management System</h1>
+
+            <button id="addEmployeeBtn">
+                + Add Employee
+            </button>
+        </header>
+
+        <section class="stats">
+
+            <div class="card glass">
+                <h3>Total Employees</h3>
+                <span id="totalEmployees">0</span>
+            </div>
+
+            <div class="card glass">
+                <h3>Payroll Cost</h3>
+                <span id="payrollCost">$0</span>
+            </div>
+
+            <div class="card glass">
+                <h3>Departments</h3>
+                <span id="departments">0</span>
+            </div>
+
+        </section>
+
+        <section class="glass searchBox">
+            <input type="text" id="search" placeholder="Search employee...">
+        </section>
+
+        <section class="glass table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Department</th>
+                        <th>Position</th>
+                        <th>Salary</th>
+                        <th>Bonus</th>
+                        <th>Deduction</th>
+                        <th>Net</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="employeeTable"></tbody>
+
+            </table>
+
+        </section>
+
+    </div>
+
+    <div class="modal" id="modal">
+
+        <div class="modal-content glass">
+
+            <h2>Add Employee</h2>
+
+            <input id="name" placeholder="Name">
+
+            <input id="department" placeholder="Department">
+
+            <input id="position" placeholder="Position">
+
+            <input id="salary" type="number" placeholder="Salary">
+
+            <input id="bonus" type="number" placeholder="Bonus">
+
+            <input id="deduction" type="number" placeholder="Deduction">
+
+            <button id="saveEmployee">
+                Save Employee
+            </button>
+
+        </div>
+
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+</body>
+
+</html>
